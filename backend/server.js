@@ -30,7 +30,7 @@
         host: '127.0.0.1',
         port: 3306, // Usamos el puerto libre para evitar el "Shutdown"
         user: 'root',
-        password: '1234',
+        password: '',
         database: 'agro_merge_db'
     });
 

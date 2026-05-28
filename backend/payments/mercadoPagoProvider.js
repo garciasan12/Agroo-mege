@@ -26,7 +26,7 @@ const {
 // ===============================================
 const client = new MercadoPagoConfig({
 
-    accessToken: ''
+    accessToken: 'APP_USR-3155793698503457-052803-9a80123326c1b37bf4ce6991d177696e-3433176568'
 
 });
 
